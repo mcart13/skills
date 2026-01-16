@@ -1,0 +1,6 @@
+[interface]
+display_name = "Scope Analyst"
+icon = "scope"
+color = "#84cc16"
+order_priority = 65
+short_description = "Surface ambiguities and risks before planning."

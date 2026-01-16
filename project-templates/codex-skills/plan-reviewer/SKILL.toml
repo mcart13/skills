@@ -1,0 +1,6 @@
+[interface]
+display_name = "Plan Reviewer"
+icon = "plan"
+color = "#0ea5e9"
+order_priority = 65
+short_description = "Validate work plans for completeness and compliance."

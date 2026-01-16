@@ -1,0 +1,6 @@
+[interface]
+display_name = "Web Design Guidelines"
+icon = "design"
+color = "#3b82f6"
+order_priority = 50
+short_description = "Review UI against web interface guidelines."

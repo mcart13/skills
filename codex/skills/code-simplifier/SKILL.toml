@@ -1,0 +1,6 @@
+[interface]
+display_name = "Code Simplifier"
+icon = "simplify"
+color = "#10b981"
+order_priority = 60
+short_description = "Refactor and simplify code without changing behavior."

@@ -1,0 +1,6 @@
+[interface]
+display_name = "Architect"
+icon = "arch"
+color = "#0f766e"
+order_priority = 75
+short_description = "System design and architecture strategy for BOMvault services."

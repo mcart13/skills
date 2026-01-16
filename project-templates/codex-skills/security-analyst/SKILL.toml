@@ -1,0 +1,6 @@
+[interface]
+display_name = "Security Analyst"
+icon = "security"
+color = "#b91c1c"
+order_priority = 80
+short_description = "Security analysis and threat modeling for BOMvault."

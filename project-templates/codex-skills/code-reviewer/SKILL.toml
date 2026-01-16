@@ -1,0 +1,6 @@
+[interface]
+display_name = "Code Reviewer"
+icon = "review"
+color = "#16a34a"
+order_priority = 85
+short_description = "Code review for bugs, security, RLS, and maintainability."

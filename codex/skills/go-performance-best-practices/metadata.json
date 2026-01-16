@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "organization": "Codex",
+  "date": "January 2026",
+  "abstract": "Performance optimization guide for Go codebases with 41 rules across 8 categories. Focuses on measurement, allocation, strings/bytes, concurrency, GC tuning, I/O, and work avoidance. Each rule includes concise rationale, bad/good examples, and references to official Go documentation.",
+  "references": [
+    "https://pkg.go.dev/testing",
+    "https://go.dev/blog/profiling-go-programs",
+    "https://pkg.go.dev/runtime/pprof",
+    "https://go.dev/doc/faq",
+    "https://go.dev/doc/gc-guide",
+    "https://pkg.go.dev/runtime/debug",
+    "https://go.dev/doc/effective_go",
+    "https://go.dev/blog/slices-intro",
+    "https://pkg.go.dev/builtin",
+    "https://pkg.go.dev/strings",
+    "https://pkg.go.dev/bytes",
+    "https://pkg.go.dev/strconv",
+    "https://pkg.go.dev/regexp",
+    "https://pkg.go.dev/context",
+    "https://pkg.go.dev/sync",
+    "https://pkg.go.dev/sync/atomic",
+    "https://pkg.go.dev/bufio",
+    "https://pkg.go.dev/io",
+    "https://pkg.go.dev/net/http",
+    "https://go.dev/blog/pipelines"
+  ]
+}

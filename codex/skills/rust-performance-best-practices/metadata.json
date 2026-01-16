@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "organization": "Codex",
+  "date": "January 2026",
+  "abstract": "Performance optimization guide for Rust codebases with 41 rules across 8 categories. Emphasizes build profiles, benchmarking, allocation, data-structure choice, iteration, synchronization, I/O buffering, and safe use of low-level tools. Each rule includes examples and references to official Rust documentation.",
+  "references": [
+    "https://doc.rust-lang.org/cargo/reference/profiles.html",
+    "https://doc.rust-lang.org/rustc/codegen-options/index.html",
+    "https://doc.rust-lang.org/std/vec/struct.Vec.html",
+    "https://doc.rust-lang.org/beta/std/string/struct.String.html",
+    "https://doc.rust-lang.org/std/collections/struct.HashMap.html",
+    "https://doc.rust-lang.org/std/collections/linked_list/index.html",
+    "https://doc.rust-lang.org/std/collections/index.html",
+    "https://doc.rust-lang.org/std/io/struct.BufWriter.html",
+    "https://doc.rust-lang.org/std/io/trait.BufRead.html",
+    "https://doc.rust-lang.org/std/sync/index.html",
+    "https://doc.rust-lang.org/std/hint/fn.black_box.html",
+    "https://doc.rust-lang.org/nomicon/other-reprs.html",
+    "https://doc.rust-lang.org/std/mem/union.MaybeUninit.html",
+    "https://doc.rust-lang.org/book/",
+    "https://doc.rust-lang.org/book/ch13-02-iterators.html",
+    "https://doc.rust-lang.org/cargo/commands/cargo-bench.html"
+  ]
+}

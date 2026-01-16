@@ -1,0 +1,6 @@
+[interface]
+display_name = "TypeScript Performance Best Practices"
+icon = "typescript"
+color = "#3178c6"
+order_priority = 50
+short_description = "TypeScript build, type-checking, and tsserver performance best practices."

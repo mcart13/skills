@@ -1,0 +1,6 @@
+[interface]
+display_name = "Go Performance Best Practices"
+icon = "go"
+color = "#00ADD8"
+order_priority = 50
+short_description = "Go profiling, allocation, GC, and I/O performance best practices."

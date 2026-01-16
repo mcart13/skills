@@ -1,0 +1,6 @@
+[interface]
+display_name = "Rust Performance Best Practices"
+icon = "rust"
+color = "#DEA584"
+order_priority = 50
+short_description = "Rust build, allocation, and codegen performance best practices."

@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "organization": "Codex",
+  "date": "January 2026",
+  "abstract": "Comprehensive performance optimization guide for TypeScript codebases, designed for AI agents and LLMs. Contains 43 rules across 8 categories, prioritized by impact from critical project-graph and type-system optimizations to diagnostics and tsserver tuning. Each rule includes explanations, incorrect vs. correct examples, and references to official TypeScript documentation.",
+  "references": [
+    "https://github.com/microsoft/TypeScript/wiki/Performance",
+    "https://www.typescriptlang.org/docs/handbook/project-references.html",
+    "https://www.typescriptlang.org/tsconfig",
+    "https://www.typescriptlang.org/tsconfig/types.html",
+    "https://www.typescriptlang.org/tsconfig/traceResolution.html",
+    "https://www.typescriptlang.org/tsconfig/explainFiles.html",
+    "https://www.typescriptlang.org/tsconfig/extendedDiagnostics.html",
+    "https://www.typescriptlang.org/tsconfig/diagnostics.html",
+    "https://www.typescriptlang.org/tsconfig/generateTrace.html",
+    "https://www.typescriptlang.org/tsconfig/disableReferencedProjectLoad.html",
+    "https://www.typescriptlang.org/tsconfig/disableSolutionSearching.html",
+    "https://www.typescriptlang.org/tsconfig/disableSourceOfProjectReferenceRedirect.html",
+    "https://www.typescriptlang.org/tsconfig/typeAcquisition.html",
+    "https://www.typescriptlang.org/tsconfig/disableFilenameBasedTypeAcquisition.html",
+    "https://www.typescriptlang.org/tsconfig/resolvePackageJsonExports.html",
+    "https://www.typescriptlang.org/tsconfig/isolatedDeclarations.html",
+    "https://www.typescriptlang.org/tsconfig/emitDeclarationOnly.html",
+    "https://www.typescriptlang.org/tsconfig/stripInternal.html",
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-5-6/",
+    "https://github.com/microsoft/TypeScript/wiki/Performance-Tracing"
+  ]
+}
